@@ -1,0 +1,8 @@
+{
+  "id" : 1,
+  "projectName" : "MyTestProject",
+  "techStack" : "Java,Spring Boot",
+  "location" : "/projects/test",
+  "description" : "A test Java project",
+  "status" : true
+}

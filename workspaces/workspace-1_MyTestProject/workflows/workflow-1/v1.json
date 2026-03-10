@@ -1,0 +1,13 @@
+{
+  "id" : 1,
+  "workspaceId" : 1,
+  "requirementId" : 1,
+  "userStoryId" : 1,
+  "agentName" : "RequirementAnalysisAgent",
+  "state" : "INIT",
+  "sequenceNumber" : 1,
+  "inputFilePath" : "/input/requirement.txt",
+  "outputFilePath" : null,
+  "completionStatus" : false,
+  "createdAt" : [ 2026, 3, 10, 18, 1, 43, 639529500 ]
+}

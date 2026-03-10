@@ -1,0 +1,12 @@
+{
+  "inputFileLocation" : "/input/requirement.txt",
+  "userStoryId" : 1,
+  "agentName" : "RequirementAnalysisAgent",
+  "eventType" : "STATE_CHANGED",
+  "requirementId" : 1,
+  "workflowId" : 1,
+  "newState" : "IN_PROGRESS",
+  "workspaceId" : 1,
+  "previousState" : "INIT",
+  "timestamp" : "2026-03-10T18:02:31.087191400"
+}
